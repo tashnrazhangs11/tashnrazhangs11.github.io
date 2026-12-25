@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久产国品操_国货匠心久产操_国品传承健身操</title>
+<meta name="description" content="久产国品操是融合国货工艺与东方养生理念的操练体系，覆盖教学课程、动作解析、品牌故事与线下场馆，助力久产国品操走进日常。">
+<meta name="keywords" content="久产国品操,国货匠心久产操,国品传承健身操">
+<meta name="author" content="久产国品操">
+<link rel="canonical" href="https://www.jiuchan-guopin-cao.example/">
+<meta property="og:title" content="久产国品操_国货匠心久产操_国品传承健身操">
+<meta property="og:description" content="久产国品操融合国货工艺与东方养生理念，提供分级课程、动作解析与操练场馆信息。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f4b;
+  --brand-dark:#14402f;
+  --brand-light:#2f8a6c;
+  --accent:#c9803a;
+  --accent-soft:#f2e2cd;
+  --ink:#17231f;
+  --ink-2:#41544c;
+  --line:#dbe6e1;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,64,47,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.2rem}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.04em;color:var(--brand-dark);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,138,108,.35);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 80% -10%,#dff0e8 0%,transparent 60%),linear-gradient(160deg,#f4f8f6,#e9f2ed);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#8a561f;border-radius:999px;
+  padding:.3rem .85rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+}
+h1{
+  font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.2;margin:.9rem 0 .6rem;
+  color:var(--brand-dark);letter-spacing:.01em;
+}
+h1 .hl{color:var(--brand-light)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:46em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:12px;padding:.7rem 1.3rem;font-size:.95rem;font-weight:700;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,75,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-light);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff;
+  transform:rotate(-1.2deg);transition:transform .4s;
+}
+.hero-figure:hover{transform:rotate(0)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-dark);margin:.3rem 0 .5rem;line-height:1.3;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand-light);text-transform:uppercase}
+
+/* 卡网格 */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd9cd}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.badge{
+  display:inline-block;font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+  background:#e6f2ec;color:var(--brand);letter-spacing:.04em;
+}
+.badge.amber{background:var(--accent-soft);color:#8a561f}
+
+/* 课程筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.course{display:flex;flex-direction:column;gap:.6rem}
+.course-img{border-radius:12px;overflow:hidden;background:#e6f2ec}
+.course-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.is-liked{background:#fdecec;border-color:#f0b3b3;color:#b23c3c;font-weight:700}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.32rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:all .18s;
+}
+.fav-btn.is-fav{background:var(--accent-soft);border-color:#e0bb8c;color:#8a561f;font-weight:700}
+.empty-note{color:var(--ink-2);font-size:.92rem;display:none}
+.empty-note.show{display:block}
+
+/* 图文错落 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;color:var(--ink-2);font-size:.95rem}
+.split li{margin:.4rem 0}
+
+/* 时间线 */
+.timeline{border-left:2px solid var(--line);margin-left:.4rem;padding-left:1.4rem}
+.timeline-item{position:relative;padding-bottom:1.5rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.85rem;top:.5rem;width:11px;height:11px;
+  border-radius:50%;background:var(--brand-light);box-shadow:0 0 0 4px #e2f0ea;
+}
+.timeline-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-dark)}
+.timeline-item .year{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+.timeline-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbf9}
+.faq-q .plus{color:var(--brand-light);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* 报名/表单 */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin:.2rem 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.9rem)}
+.cta p{color:#d6e8df;margin:0;font-size:.95rem}
+.form-row{display:flex;flex-wrap:wrap;gap:.6rem}
+.form-row input{
+  flex:1 1 160px;padding:.72rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.form-row input::placeholder{color:#c9e0d6}
+.form-note{font-size:.8rem;color:#b9d5c9;margin-top:.6rem}
+
+/* 页脚 */
+footer{background:#12241d;color:#c7d8d1;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin:.35rem 0;font-size:.88rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .logo{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fa9a0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 悬浮工具 */
+.tools{position:fixed;right:1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.tool{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:.95rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 6px 18px rgba(20,64,47,.14);transition:transform .18s,background .18s,color .18s;
+}
+.tool:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none;order:-1}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .9rem 1rem;
+    display:none;box-shadow:0 14px 24px rgba(20,64,47,.10);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .g3,.g2,.split,.cta{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .topbar-inner{position:relative}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .tools{right:.7rem;bottom:.8rem}
+  .tool{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="久产国品操 首页">
+      <span class="logo-mark">久产</span>
+      <span>久产国品操</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#courses">课程体系</a>
+      <a href="#method">动作解析</a>
+      <a href="#story">品牌故事</a>
+      <a href="#scene">操练场景</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">国货匠心 · 东方操练体系</span>
+        <h1>久产国品操：把<span class="hl">国品传承</span>练进每一天</h1>
+        <p class="lead">久产国品操以传统导引走势为骨架，融合现代体能训练的节奏与负荷管理，形成一套可分级、可量化、可持续的操练方案。无论清晨舒展、午间唤醒还是晚间放松，都能以最短时间进入稳定状态，让国货匠心的沉静与身体的节奏彼此呼应。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看课程体系</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4 级</b><span>由入门到进阶的分级设计</span></div>
+          <div class="stat"><b>12 式</b><span>核心动作，覆盖全身主要肌群</span></div>
+          <div class="stat"><b>28 馆</b><span>线下操练点持续开放</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=70" alt="久产国品操学员在明亮的训练空间中进行分级操练" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </div>
+
+  <!-- 课程体系 -->
+  <section id="courses">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Curriculum</span>
+        <h2>久产国品操课程体系：按体能与时间分级</h2>
+        <p>课程以久产国品操的十二式核心动作为主线，按强度与时长拆分，学员可依据当日状态自由切换。点击标签筛选适合的课程，收藏你计划练习的模块。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="课程筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="begin" aria-pressed="false">入门</button>
+        <button class="chip" type="button" data-filter="mid" aria-pressed="false">进阶</button>
+        <button class="chip" type="button" data-filter="short" aria-pressed="false">碎片时间</button>
+        <button class="chip" type="button" data-filter="night" aria-pressed="false">夜间放松</button>
+      </div>
+
+      <div class="grid g3" id="courseGrid">
+        <article class="card course" data-tags="begin">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="久产国品操入门课程中的站姿呼吸与基础架势练习" width="800" height="520" loading="lazy"></div>
+          <span class="badge">入门 · 20 分钟</span>
+          <h3>起势与呼吸：久产国品操第一课</h3>
+          <p>从站姿、足底受力到腹式呼吸，建立久产国品操的基础节奏。适合零基础学员与久坐人群，重点是找到身体的稳定起点。</p>
+          <div class="course-foot">
+            <button class="like-btn" type="button" data-count="126">赞 126</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="short">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=70" alt="午间碎片时间进行久产国品操短套路的伸展动作" width="800" height="520" loading="lazy"></div>
+          <span class="badge amber">碎片时间 · 8 分钟</span>
+          <h3>午间唤醒：久产国品操八分钟短套</h3>
+          <p>针对肩颈与腰背的紧凑组合，利用工位旁的一小块空间即可完成。动作幅度克制，出汗少、恢复快，适合工作间隙穿插。</p>
+          <div class="course-foot">
+            <button class="like-btn" type="button" data-count="214">赞 214</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="mid">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="进阶学员练习久产国品操转体与重心转移动作" width="800" height="520" loading="lazy"></div>
+          <span class="badge">进阶 · 35 分钟</span>
+          <h3>转体与重心：久产国品操中阶套路</h3>
+          <p>引入转体、单腿支撑与重心转移，强调核心稳定与下肢控制。建议已能稳定完成入门套路的学员进入，配速由节拍提示引导。</p>
+          <div class="course-foot">
+            <button class="like-btn" type="button" data-count="178">赞 178</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="night">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=70" alt="夜间在柔和灯光下进行久产国品操舒缓收势练习" width="800" height="520" loading="lazy"></div>
+          <span class="badge amber">夜间放松 · 15 分钟</span>
+          <h3>收势与静心：久产国品操晚间舒缓</h3>
+          <p>以缓慢的收势动作与呼吸校准结束一天，帮助心率回落。动作幅度小、节拍慢，适合睡前进行，减少身体僵硬感。</p>
+          <div class="course-foot">
+            <button class="like-btn" type="button" data-count="96">赞 96</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="begin mid">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=800&q=70" alt="小班课上进行久产国品操双人配合与队形演练" width="800" height="520" loading="lazy"></div>
+          <span class="badge">小班 · 50 分钟</span>
+          <h3>队形与配合：久产国品操双人演练</h3>
+          <p>在教练口令下完成双人队形转换，训练空间感与协同节奏。适合希望提升专注度、并体验集体操练氛围的学员。</p>
+          <div class="course-foot">
+            <button class="like-btn" type="button" data-count="143">赞 143</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="mid">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=70" alt="久产国品操体能强化组合中的弓步与蹲起训练" width="800" height="520" loading="lazy"></div>
+          <span class="badge">强化 · 40 分钟</span>
+          <h3>稳下肢：久产国品操强化组合</h3>
+          <p>以弓步、半蹲与提踵为主要负荷，配合久产国品操的呼吸节拍，逐周递进组数。适合追求稳定与力量感的人群。</p>
+          <div class="course-foot">
+            <button class="like-btn" type="button" data-count="165">赞 165</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前筛选条件下暂无课程，试试切换到其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 动作解析 -->
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Movement</span>
+        <h2>久产国品操动作解析：十二式的三个关键层次</h2>
+        <p>久产国品操的动作设计并非单纯追求幅度，而是围绕呼吸、轴线与负荷分配三层逻辑展开。理解这三层，动作自然稳，练习也更耐久。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <span class="badge">第一层</span>
+          <h3>呼吸先行：先定节拍再定幅度</h3>
+          <p>久产国品操强调呼吸与动作同步。起势时吸气撑开胸廓，转体时呼气收紧核心，节拍一旦稳定，动作幅度便可在安全区间内逐步扩大。</p>
+        </div>
+        <div class="card">
+          <span class="badge">第二层</span>
+          <h3>轴线对齐：头、脊、髋一条线</h3>
+          <p>保持头顶到髋部的垂直轴线，是避免代偿的根本。练习过程中若出现耸肩、塌腰或膝内扣，应降低强度回到基础架势重新建立对齐。</p>
+        </div>
+        <div class="card">
+          <span class="badge">第三层</span>
+          <h3>负荷分配：足底到核心的力量传递</h3>
+          <p>受力从足底经小腿、骨盆传至核心，再由核心带动上肢。久产国品操的分级设计中，每一级都在增加这一传递链的负荷，而非局部堆量。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=900&q=70" alt="教练示范久产国品操重心转移时的下肢与躯干对齐" width="900" height="600" loading="lazy">
+        </figure>
+        <div>
+          <h2 style="font-size:clamp(1.3rem,2.2vw,1.7rem);color:var(--brand-dark);margin-top:0">每日十分钟，久产国品操如何嵌进生活</h2>
+          <p style="color:var(--ink-2)">对多数练习者而言，久产国品操的价值在于可持续。它不依赖大型器械，也不需要长时间连续投入，只要保证呼吸与轴线正确，十分钟就能完成一次有效唤醒。</p>
+          <ul>
+            <li><strong>晨起：</strong>以起势与舒展为主，先恢复关节活动度，再进入轻微发力。</li>
+            <li><strong>午间：</strong>使用八分钟短套，集中处理肩颈与腰背的紧张区域。</li>
+            <li><strong>傍晚：</strong>增加转体与下肢组合，把一天积累的僵硬释放出来。</li>
+            <li><strong>睡前：</strong>只做收势与静心，降低节拍，让呼吸自然放缓。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Brand</span>
+        <h2>久产国品操的品牌故事：从工艺沉淀到日常操练</h2>
+        <p>久产国品操的“久产”二字，取自国货制造中历久不变的工艺要求——稳定、可复现、经得起时间检验。这套操练体系同样遵循这三点：动作分级稳定、教学口令可复现、练习效果可长期维持。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="year">2018</span>
+          <h3>整理十二式基础动作</h3>
+          <p>团队在多地采集传统导引走势，整理出十二式基础动作，并统一了节拍、呼吸与重心要求，形成久产国品操的第一版教学大纲。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">2020</span>
+          <h3>建立四级难度体系</h3>
+          <p>依据体能与练习时长，将课程拆分为入门、进阶、碎片时间与夜间放松四级，使不同基础的人群都能找到合适强度。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">2022</span>
+          <h3>线下操练点陆续开放</h3>
+          <p>在多个城市设立操练点，配备持证教练与统一场地标准，学员可在固定的场地节奏中完成持续练习。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="year">2026</span>
+          <h3>公开动作细节与考核标准</h3>
+          <p>发布久产国品操动作解析与考核标准，教练可通过统一流程认证，学员亦可对照标准自我检查动作质量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 操练场景 -->
+  <section id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Scenes</span>
+        <h2>久产国品操操练场景：从广场到客厅</h2>
+        <p>久产国品操不限定场地规模，只要有一块能展开双臂的空间，就能完成一次完整练习。不同场景对应不同套路，互不冲突。</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="户外广场上进行久产国品操集体晨间操练" width="800" height="500" loading="lazy" style="border-radius:12px;margin-bottom:.9rem">
+          <h3>户外集体场景</h3>
+          <p>清晨的广场或公园步道，是久产国品操最自然的练习场地。集体口令让节拍更统一，队列之间的相互参照也能帮助纠正姿态。适合结伴练习、周末集中投入的学员。</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=800&q=70" alt="室内场馆中教练带领学员进行久产国品操小班训练" width="800" height="500" loading="lazy" style="border-radius:12px;margin-bottom:.9rem">
+          <h3>室内场馆场景</h3>
+          <p>操练点内部做地面防滑与通风处理，声音与灯光保持稳定。小班制让教练可以逐一查看足底受力与膝髋角度，适合希望系统提升动作质量的学员。</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?auto=format&fit=crop&w=800&q=70" alt="居家客厅内跟随节拍完成久产国品操短套路" width="800" height="500" loading="lazy" style="border-radius:12px;margin-bottom:.9rem">
+          <h3>居家场景</h3>
+          <p>客厅、书房或阳台均可使用。久产国品操的短套路动作幅度可控，无需跳跃，地面无需额外铺垫。碎片时间开启即可，练完不影响后续安排。</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=70" alt="办公室里利用工位空间练习久产国品操肩颈动作" width="800" height="500" loading="lazy" style="border-radius:12px;margin-bottom:.9rem">
+          <h3>办公间隙场景</h3>
+          <p>久产国品操的八分钟短套专为办公空间设计，站位即可完成，不产生明显位移。肩颈、胸椎与腰背依次打开，帮助从长时间坐姿中恢复。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>久产国品操常见问题</h2>
+        <p>以下问题汇总自学员咨询，涵盖入门条件、动作安全、场地要求与课程挑选。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">零基础可以直接练久产国品操吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。久产国品操设有入门级课程，从站姿、足底受力与腹式呼吸开始。建议前两周只练起势与呼吸，等身体找到稳定节奏后再进入完整套路。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久产国品操需要器械或平坦场地吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>不需要器械。只要地面平整、能展开双臂即可，居家短套路甚至可在普通地砖上完成，无需额外铺垫，也无需跳跃空间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">练习中出现膝盖或腰部不适怎么办？<span class="plus">+</span></button>
+        <div class="faq-a"><p>应立即降低强度并回到基础架势，检查是否存在膝内扣、塌腰或重心偏移。若不适持续，应暂停练习并咨询专业教练或医生，避免带伤加量。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何选择适合自己的久产国品操课程？<span class="plus">+</span></button>
+        <div class="faq-a"><p>看两点：可支配时间与日常活动量。时间零碎选八分钟短套；久坐人群先练入门；已能稳定完成入门套路再进入转体与重心转移的中阶内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久产国品操教练如何认证？<span class="plus">+</span></button>
+        <div class="faq-a"><p>认证流程包含动作解析考核、口令节拍示范与基础安全说明三部分。通过后可获得统一认证编号，并进入操练点教学名单。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入久产国品操，从一次十分钟开始</h2>
+          <p>留下你的联系方式，我们会根据你的时间安排与身体状态，推荐对应的久产国品操课程与就近操练点信息。</p>
+        </div>
+        <div>
+          <form class="form-row" id="joinForm" novalidate>
+            <input type="text" id="joinName" placeholder="你的称呼" aria-label="你的称呼" required>
+            <input type="tel" id="joinPhone" placeholder="联系方式" aria-label="联系方式" required>
+            <button class="btn btn-primary" type="submit" style="flex:1 1 100%;justify-content:center">提交报名</button>
+          </form>
+          <p class="form-note" id="formNote">我们仅用于课程匹配与操练点推荐，不做商业推送。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark">久产</span><span>久产国品操</span></a>
+        <p style="font-size:.88rem;color:#a9c2b8;margin-top:.7rem">久产国品操围绕国货匠心的稳定与可复现逻辑，构建分级操练体系，让国品传承以身体能够记住的方式延续下去。</p>
+      </div>
+      <div>
+        <h4>课程</h4>
+        <ul>
+          <li><a href="#courses">入门起势</a></li>
+          <li><a href="#courses">碎时段短套</a></li>
+          <li><a href="#courses">中阶转体</a></li>
+          <li><a href="#courses">夜间收势</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#method">动作解析</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#scene">操练场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>课程咨询：400-000-0000</li>
+          <li>教练认证：cert@jiuchan.example</li>
+          <li>操练点合作：partner@jiuchan.example</li>
+          <li>服务时间：周一至周日 8:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久产国品操 保留所有权利</span>
+      <span>久产国品操 · 国货匠心久产操 · 国品传承健身操</span>
+    </div>
+  </div>
+</footer>
+
+<div class="tools">
+  <button class="tool" id="topBtn" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+  <button class="tool" id="shareBtn" type="button" aria-label="分享本页" title="分享本页">↗</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "久产国品操",
+  "alternateName": ["国货匠心久产操", "国品传承健身操"],
+  "url": "https://www.jiuchan-guopin-cao.example/",
+  "description": "久产国品操是融合国货工艺与东方养生理念的操练体系，提供分级课程、动作解析与线下操练点。",
+  "foundingDate": "2018",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-000-0000",
+    "contactType": "customer service",
+    "areaServed": "CN",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var timer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 课程标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#courseGrid .course');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var tags = card.dataset.tags.split(' ');
+        var hit = (f === 'all') || tags.indexOf(f) > -1;
+        card.style.display = hit ? '' : 'none';
+        if(hit) shown++;
+      });
+      emptyNote.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('is-liked');
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + (base + (liked ? 1 : 0));
+      toast(liked ? '已为这门课程点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('is-fav');
+      btn.textContent = fav ? '已收藏' : '收藏';
+      toast(fav ? '已加入你的练习清单' : '已从清单移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(url, done); });
+    } else {
+      fallback(url, done);
+    }
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'久产国品操', text:'国货匠心久产操，国品传承健身操', url:window.location.href})
+        .catch(function(){ toast('已准备好分享：可直接复制本页链接'); });
+    } else {
+      toast('可点击左侧按钮复制链接后分享');
+    }
+  });
+
+  /* 报名表单前端反馈 */
+  var form = document.getElementById('joinForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var phone = document.getElementById('joinPhone').value.trim();
+    if(!name || !phone){
+      note.textContent = '请填写称呼与联系方式后再提交。';
+      note.style.color = '#ffd9b3';
+      return;
+    }
+    note.textContent = '提交成功，我们会在一个工作日内与你联系。';
+    note.style.color = '#c9ecd8';
+    toast('报名信息已提交');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
